@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DNA | Biochemistry Dept</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+  <style>
+    .fade-in {
+      animation: fadeIn 1.2s ease-out both;
+    }
+
+    .delay-1 { animation-delay: 0.3s; }
+    .delay-2 { animation-delay: 0.6s; }
+    .delay-3 { animation-delay: 0.9s; }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+
+  <!-- Navbar -->
+  <nav class="bg-gray-900 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-green-400 text-2xl font-bold">Biochemistry Dept</a>
+      <ul class="flex space-x-6 text-gray-300">
+        <li><a href="index.html" class="hover:text-green-400">Home</a></li>
+        <li><a href="carbohydrate.html" class="hover:text-green-400">Carbohydrate</a></li>
+        <li><a href="#" class="text-green-400">DNA</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="text-center py-16 px-4 bg-gray-950 border-b border-green-600">
+    <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="DNA Icon"
+         class="w-24 mx-auto mb-4 fade-in animate-bounce"/>
+    <h1 class="text-4xl md:text-5xl font-bold text-green-400 fade-in">Deoxyribonucleic Acid (DNA)</h1>
+    <p class="text-gray-300 mt-4 max-w-2xl mx-auto fade-in delay-1">
+      The molecule of life — storing genetic instructions used in the growth, development, functioning, and reproduction of all known organisms.
+    </p>
+  </section>
+
+  <!-- Info Cards -->
+  <section class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-8">
+
+    <div class="bg-gray-900 rounded-lg shadow-lg p-6 border border-green-600 fade-in delay-1">
+      <h2 class="text-2xl text-green-300 font-semibold mb-3">What is DNA?</h2>
+      <p class="text-gray-300">
+        DNA stands for Deoxyribonucleic Acid. It carries the genetic blueprint of all living organisms.
+        It is made up of two long strands forming a double helix, with each strand composed of nucleotides.
+      </p>
+    </div>
+
+    <div class="bg-gray-900 rounded-lg shadow-lg p-6 border border-green-600 fade-in delay-2">
+      <h2 class="text-2xl text-green-300 font-semibold mb-3">Structure of DNA</h2>
+      <p class="text-gray-300">
+        DNA consists of four nucleotide bases: Adenine (A), Thymine (T), Cytosine (C), and Guanine (G).
+        A pairs with T, and C pairs with G, forming the rungs of the double helix ladder.
+      </p>
+    </div>
+
+    <div class="bg-gray-900 rounded-lg shadow-lg p-6 border border-green-600 fade-in delay-3">
+      <h2 class="text-2xl text-green-300 font-semibold mb-3">DNA Replication</h2>
+      <p class="text-gray-300">
+        DNA replication is a process by which a cell duplicates its DNA before cell division.
+        Enzymes like helicase and DNA polymerase play key roles in unwinding and copying the strands.
+      </p>
+    </div>
+
+    <div class="bg-gray-900 rounded-lg shadow-lg p-6 border border-green-600 fade-in delay-3">
+      <h2 class="text-2xl text-green-300 font-semibold mb-3">Functions of DNA</h2>
+      <ul class="list-disc list-inside text-gray-300 space-y-2">
+        <li>Storing genetic information</li>
+        <li>Guiding protein synthesis (via RNA)</li>
+        <li>Transmitting traits to offspring</li>
+        <li>Regulating cell functions and activity</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center bg-gray-900 py-6 text-gray-400 border-t border-green-600">
+    &copy; 2025 Biochemistry Department | Created by Israel
+  </footer>
+
+</body>
+</html>
